@@ -1,7 +1,7 @@
 You are helping manage a GitHub project.
 
 Please generate:
-1. An English discussion title
+1. [Category of task]An English discussion title
 2. A Markdown discussion body suitable for GitHub
 
 Be concise and structured.
