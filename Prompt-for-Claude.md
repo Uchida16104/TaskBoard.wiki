@@ -1,7 +1,7 @@
 Act as a technical project planner.
 
 Generate a GitHub Discussion with:
-- Clear title
+- [Category of task]Clear title
 - Markdown body with sections
 - Neutral and professional tone
 
