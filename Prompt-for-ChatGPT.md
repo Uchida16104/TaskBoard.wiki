@@ -9,7 +9,7 @@ https://github.com/Uchida16104/Task-Board/discussions/new?category=ideas
 Output format:
 
 Title:
-<clear English title>
+*clear English title*
 
 Body (Markdown):
 - Short summary
@@ -22,4 +22,4 @@ At the end, add:
 "Generated via ChatGPT"
 
 Source text:
-<Please write your own memo or idea>
+*Please write your own memo or idea*
