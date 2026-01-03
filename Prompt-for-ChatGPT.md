@@ -9,7 +9,7 @@ https://github.com/Uchida16104/Task-Board/discussions/new?category=ideas
 Output format:
 
 Title:
-*clear English title*
+*[Category of task]clear English title*
 
 Body (Markdown):
 - Short summary
